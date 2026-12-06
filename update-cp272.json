@@ -1,9 +1,9 @@
 {
   "schema": "ai-reminder-update-v1",
   "packageName": "com.aireminder.voicegate.ringtest.cp272fingerprint",
-  "versionCode": 79,
-  "versionName": "1.0.49-optimization-test",
-  "apkUrl": "https://github.com/tonis1000/Xiaomi-AI-Reminder-Updates/releases/download/ai-reminder-v79/voicegate-release.apk",
-  "apkSha256": "e576e52ddfcac4174eccac4df90367c7a07cec93510338cf7ca603d257a64c73",
+  "versionCode": 81,
+  "versionName": "1.0.51-home-audio-test",
+  "apkUrl": "https://github.com/tonis1000/Xiaomi-AI-Reminder-Updates/releases/download/ai-reminder-v81/voicegate-release.apk",
+  "apkSha256": "0d53bf6d33bb1c8685f2018a2e7b055fe50a964b067aff52bb2b6c1453d0d75b",
   "signerSha256": "EC51CD44CB77FD0CD86FB9C1428A34C54E2A95ECD0CD5A494C3547D012F7D0A7"
 }
